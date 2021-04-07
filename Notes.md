@@ -8,6 +8,6 @@
 
 Отредактируйте файл notes.php и замените значение переменной в 3 строке $PASSWORD на свой пароль. например, $PASSWORD = "MY_SUPER_PASSWORD";
 
-Укажите в клиенте путь до файла notes.php с параметром password=MY_SUPER_PASSWORD. например, http://myserver.ru/notes.php?password=MY_SUPER_PASSWORD 
+Укажите в клиенте (настройки>Заметки>Удалённый сервер>Ссылка) путь до файла notes.php с параметром password=MY_SUPER_PASSWORD. например, http://myserver.ru/notes.php?password=MY_SUPER_PASSWORD 
 
 Клиент сделает запрос и проверит правильность пути
